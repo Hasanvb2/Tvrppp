@@ -7,7 +7,7 @@ import telebot
 from telebot.types import InlineKeyboardButton, InlineKeyboardMarkup
 
 # ========== AYAR ==========
-TOKEN = os.environ.get("BOT_TOKEN", "9222035439:AAHF4IAoI5MUPSROjq7MTxLOAdcOZqN0jCQ")
+TOKEN = os.environ.get("BOT_TOKEN", "9222035439:AAElv248N14Y7sLsh1Jt7o3M8HMWGQ9wIsQ")
 ADMIN_IDS = {int(x) for x in os.environ.get("ADMIN_IDS", "9055233259").split(",") if x.strip().isdigit()}
 BASE = os.path.abspath(os.environ.get("DATA_DIR", "data"))
 os.makedirs(BASE, exist_ok=True)
